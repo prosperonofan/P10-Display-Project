@@ -1,0 +1,27 @@
+# Arduino IDE build files
+build/
+*.hex
+*.elf
+*.bin
+
+# Compiled object files
+*.o
+*.a
+
+# Arduino IDE temporary files
+*.tmp
+*.bak
+
+# VS Code settings
+.vscode/
+
+# PlatformIO
+.pio/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local secrets and credentials
+secrets.h
+credentials.h
